@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/Novel Studio/
+!/Novel Lab/
+!/启动小说创作.command
+.DS_Store
+.env*
+*.pem
+*.key
+*.db*
+*.sqlite*
+data/
+exports/
+upgrade_backups/
+__pycache__/
+.verify-dist/
+质量评测_*.json
